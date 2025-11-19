@@ -1,0 +1,5 @@
+{
+  "name": "Finanzas Pro",
+  "description": "Una PWA robusta de Finanzas Personales que implementa la regla presupuestaria 50/30/20. Versión moderna construida con React, TypeScript y Tailwind. Utiliza LocalStorage para persistencia de datos e integra Google Gemini para asesoramiento financiero con IA.",
+  "requestFramePermissions": []
+}
